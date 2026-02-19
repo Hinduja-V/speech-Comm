@@ -1,0 +1,7 @@
+{
+  "name": "TriLingual Tot: Kids Learning Adventure",
+  "description": "A colorful, interactive learning app for children aged 3-6 supporting English, Tamil, and Hindi with adaptive levels, voice narration, and AI-powered progress insights.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
